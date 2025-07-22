@@ -1,4 +1,7 @@
-1. 判断对象的类是否加载 未加载的 -> loading --> linking(verification/preparation/resolution) -> initiation 
+对象的实例化 -> 创建对象的方式 new 关键字， 反射的方式
+
+
+1. 判断对象的对应的类是否加载 未加载的（在元空间中去查找是否有加载过） -> loading --> linking(verification/preparation/resolution) -> initiation 
 2. 为对象分配内存空间 堆内存 如何内存是规整的 就是用指针碰撞 Serial， Pra，  如何不是规整的 就要使用 空闲列表的方式 比如CMS 垃圾收集器
 3. 处理并发安全问题
 4. 初始化分配空间 给属性默认初始化数值
